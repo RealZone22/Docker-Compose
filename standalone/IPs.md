@@ -21,11 +21,12 @@
 |-------------|-------------|
 | VaultWarden | 10.1.5.2    |
 
-## MariaDB / PHPMyAdmin
+## MariaDB / PHPMyAdmin / Postgresql
 | Service    | IP          |
 |------------|-------------|
 | MariaDB    | 10.1.6.254  |
 | PHPMyAdmin | 10.1.6.253  |
+| Postgresql | 10.1.6.252  |
 
 ## Watchtower
 | Service    | IP          |
